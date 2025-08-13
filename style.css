@@ -1,0 +1,168 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  list-style: none;
+  text-decoration: none;
+}
+.navbar {
+  background-color: #010305cc;
+}
+.vue-logo {
+  width: 103px;
+  height: 75px;
+}
+.hover {
+  color: white;
+}
+.hover:hover {
+  color: #ed8e00;
+}
+
+.header {
+  background-image: url(./img/king-kong.png);
+  background-position: center;
+  background-size: cover;
+}
+.tugma {
+  background-color: #f18128;
+  padding-block: 13px;
+}
+.tugma:hover {
+  color: white;
+  background-color: #040d1f;
+  padding-block: 13px;
+}
+/* films */
+.films {
+  background-color: #040d1f;   
+  width: 100%;
+}
+  .u1{
+    background: 
+      linear-gradient(180deg, rgba(241, 129, 40, 0.35) 0%, rgba(0, 0, 0, 0.71) 51.04%, rgba(7, 15, 25, 0.8) 100%),
+      url('img/u1.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 367px;
+    width: 255px;
+  } 
+  .u2{
+    background: 
+      linear-gradient(180deg, rgba(241, 129, 40, 0.35) 0%, rgba(0, 0, 0, 0.71) 51.04%, rgba(7, 15, 25, 0.8) 100%),
+      url('img/u-2.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 367px;
+    width: 255px;
+  } 
+  .u3{
+    background: 
+      linear-gradient(180deg, rgba(241, 129, 40, 0.35) 0%, rgba(0, 0, 0, 0.71) 51.04%, rgba(7, 15, 25, 0.8) 100%),
+      url('img/u-3.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 367px;
+    width: 255px;
+  } 
+  .u4{
+    background: 
+      linear-gradient(180deg, rgba(241, 129, 40, 0.35) 0%, rgba(0, 0, 0, 0.71) 51.04%, rgba(7, 15, 25, 0.8) 100%),
+      url('img/u-4.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 367px;
+    width: 255px;
+  } 
+ .film{
+  color:#ed8e00;
+ }
+ .div-{
+  border: 2px solid  #ed8e00;
+  width: 80px;
+ }
+ .film-button{
+  border: 1px solid white;
+  background-color: transparent;
+ }
+ .u1-text{
+  font-size: 14px;
+ }
+ /* films */
+ /* white-bg */
+ .white-bg{
+  background-image: url(./img/white-bg.png);
+  background-position: center;
+  background-size: cover;
+  height: 500px;
+ }
+ body{
+background-color: #040d1f;
+ }
+ /* white-bg */
+ /* kolleksiya */
+ .div-n{
+  border: 2px solid  #ed8e00;
+  width: 190px
+ }
+ .kollek-1{
+  background-image: url(img/kollek-1.png);
+  height: 193px;
+  width: 350px;
+ }
+ .kollek-2{
+  background-image: url(img/kollek-2.png);
+  height: 193px;
+  width: 350px;
+ }
+ .kollek-3{
+  background-image: url(img/kollek-3.png);
+  height: 193px;
+  width: 350px;
+ }
+ .div{
+  border: 2px solid  #ed8e00;
+  width: 100px
+ }
+ .series{
+  background-image: url(./img/game-1.png);
+  background-position: center;
+  background-size: cover; 
+  height: 100%;
+ }
+ .flash-1{
+  background-image: url(./img/footer-1.png);
+  height:415px;
+  width:  540px;
+ }
+ .flash-2{
+  background-image: url(./img/footer-2.png);
+  height: 183px;
+  width: 255px;
+ }
+ .flash-3{
+  background-image: url(./img/footer-3.png);
+  height: 183px;
+  width: 255px;
+ }
+ .flash-4{
+  background-image: url(./img/footer-4.png);
+  height: 183px;
+  width: 255px;
+ }
+ .flash-5{
+  background-image: url(./img/footer-5.png);
+  height: 183px;
+  width: 255px;
+ }
+ /* kolleksiya */
+ /* footer */
+.footer{
+  background: linear-gradient(90deg, #FF8C30 0%, #9F4700 100%);
+height: 70px;
+}
+ /* footer */
